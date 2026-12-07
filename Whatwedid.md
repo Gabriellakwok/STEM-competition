@@ -72,3 +72,7 @@
 
 <img width="1728" height="1117" alt="image" src="https://github.com/user-attachments/assets/e3fb2149-be67-4d65-b6b8-183a0dadb8c7" />
 
+* now I have set up the dummy clinic. next step is a manual test to make sure that the controls are configured correctly
+
+
+## 3 Manual test of configurations
