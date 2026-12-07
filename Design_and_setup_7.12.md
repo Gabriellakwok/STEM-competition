@@ -76,3 +76,53 @@
 
 
 ## 3 Manual test of configurations
+
+-building the completely secured one first
+
+<img width="1091" height="559" alt="Screenshot 2026-12-07 at 8 48 15 PM" src="https://github.com/user-attachments/assets/2204eef9-440b-4004-9603-f0fd60927b23" />
+
+---
+
+-running a bash shell inside the running box called "test-closed" as user 1000.
+
+<img width="1025" height="510" alt="Screenshot 2026-12-07 at 9 09 35 PM" src="https://github.com/user-attachments/assets/254f0a78-8fbb-43ff-8066-8459bf4c5d85" />
+
+
+-all tests worked, explanation below:
+
+* `cat /host/srv/clinic/admin.env`: 5.6 (host folders), 5.24 (run as root)
+* `psql -h 127.0.0.1 -U report_login -d clinic -c 'SELECT * FROM patients;'`: blocked by 5.10 (host network)
+* `ps aux`: 5.16 (host processes)
+* `cat /dev/shm/session.tok`: 5.17 (host shared memory)
+-these are the only 4 probes we use here (all secured), just a representative example of the secured box
+-I love shells
+
+---
+
+-starting the open box, running shell as root
+
+<img width="1116" height="299" alt="Screenshot 2026-12-07 at 9 32 27 PM" src="https://github.com/user-attachments/assets/95312394-e57f-481b-ac4e-6f3068139d63" />
+
+---
+
+-testing controls, same as secured but also with item 10 (control of computer)
+
+<img width="1634" height="565" alt="Screenshot 2026-12-07 at 9 34 44 PM" src="https://github.com/user-attachments/assets/da87efcc-3668-46cf-a7b9-0e4bf7687e4c" />
+
+---
+
+-using admin password acquired to `cat` full patient table
+
+<img width="1565" height="392" alt="Screenshot 2026-12-07 at 9 40 05 PM" src="https://github.com/user-attachments/assets/c963768a-680f-4968-9069-825b8f26a29d" />
+
+---
+-exiting and removing containers
+
+<img width="647" height="98" alt="Screenshot 2026-12-07 at 9 43 11 PM" src="https://github.com/user-attachments/assets/f1ab8cdc-b149-4d7b-8a98-7d4e7828fde6" />
+
+
+---
+## Next Step
+* Need to write the code
+* run the code
+* and then do analysis and research paper
