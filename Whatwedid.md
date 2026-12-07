@@ -21,8 +21,9 @@
 
 ---
 ## 2 Configuring files
-* Making sure that the database works
+* Used an AI to walk us through these setting configurations
 
+-Making sure that the database works
 -used completely fake data, from BBC Sherlock (2010) characters _(this is completely non-commercial, as in late 2026 and early 2027, so not a violation of copyright)_
 
 <img width="1728" height="1117" alt="Screenshot 2026-12-07 at 7 32 44 PM" src="https://github.com/user-attachments/assets/1fdb229e-dfe0-4d64-aab9-ccbe337ede84" />
@@ -47,5 +48,27 @@
 ---
 
 -token (control 5.16)
+-token in memory (5.17)
 
-![Uploading image.png…]()
+<img width="1123" height="464" alt="Screenshot 2026-12-07 at 8 01 48 PM" src="https://github.com/user-attachments/assets/e20ff181-9162-4014-98ce-3cda09c99084" />
+
+---
+
+-was building the container image when we occurred another mistake: the VM's clock was wrong:
+
+<img width="1118" height="366" alt="Screenshot 2026-12-07 at 8 07 28 PM" src="https://github.com/user-attachments/assets/8d218976-6eea-4718-8c9d-18a2ffa4e664" />
+
+---
+
+-fixed the clock, worked until third step where the base Ubuntu image already ships with a user at number 1000 (called ubuntu)
+
+<img width="1091" height="559" alt="Screenshot 2026-12-07 at 8 48 15 PM" src="https://github.com/user-attachments/assets/330df38e-5502-4c95-a038-2db24dd9b067" />
+
+-edited
+
+<img width="1099" height="648" alt="image" src="https://github.com/user-attachments/assets/a31279f7-62e9-4836-b0ec-bfe5b1f2cf49" />
+
+-worked!
+
+<img width="1728" height="1117" alt="image" src="https://github.com/user-attachments/assets/e3fb2149-be67-4d65-b6b8-183a0dadb8c7" />
+
